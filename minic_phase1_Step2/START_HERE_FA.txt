@@ -1,0 +1,20 @@
+MiniC Front End - Integrated Step 2 (C++17)
+
+1) Windows / MinGW:
+   Run build.bat
+   Run tests\run_integration_tests.bat
+
+2) CMake:
+   cmake -S . -B build
+   cmake --build build
+   ctest --test-dir build --output-on-failure
+
+3) Run:
+   minic.exe tests\valid_recursion_array.mc --tokens --ast
+
+Read:
+- README.md
+- docs/INTEGRATION_STEP2.md
+- docs/PHASE1_REVIEW_AND_STEP2.md
+
+All project source files and test runners are C++.
