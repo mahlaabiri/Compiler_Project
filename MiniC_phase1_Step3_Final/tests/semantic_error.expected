@@ -1,0 +1,4 @@
+[SEMANTIC ERROR] Line 3, Column 17: initializer type does not match variable type
+[SEMANTIC ERROR] Line 4, Column 5: cannot assign to final variable 'fixed'
+[SEMANTIC ERROR] Line 5, Column 9: if condition must have type bool
+[SEMANTIC ERROR] Line 6, Column 5: break is allowed only inside a loop

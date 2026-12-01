@@ -1,0 +1,4 @@
+[SEMANTIC ERROR] Line 2, Column 12: void function cannot return a value
+[SEMANTIC ERROR] Line 3, Column 11: non-void function must return a value
+[SEMANTIC ERROR] Line 5, Column 7: function argument type mismatch
+[SEMANTIC ERROR] Line 6, Column 5: function argument count mismatch

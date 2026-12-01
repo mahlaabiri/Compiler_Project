@@ -1,0 +1,2 @@
+[LEXICAL ERROR] Line 2, Column 13: invalid token '12abc' (integer literal cannot be followed by letters)
+[LEXICAL ERROR] Line 3, Column 5: invalid character '@'

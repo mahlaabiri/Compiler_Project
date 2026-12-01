@@ -1,0 +1,9 @@
+/build/
+minic
+minic.exe
+*.o
+*.obj
+*.exe
+__pycache__/
+
+tests/.unit_build/
